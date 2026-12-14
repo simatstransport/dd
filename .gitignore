@@ -1,0 +1,5 @@
+node_modules/
+dist/
+processed/temp-segments/
+.DS_Store
+*.log

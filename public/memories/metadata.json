@@ -1,0 +1,6 @@
+{
+  "_instructions": "Optional metadata overrides. Keys are relative filenames inside public/memories/photos or public/memories/videos.",
+  "featured": [],
+  "exclude": [],
+  "items": {}
+}
